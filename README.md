@@ -1,18 +1,22 @@
 ## Venkat Ramachandran
 
-I lead engineering teams that build AI platforms. My focus is how to let AI agents act in regulated work and still pass an audit: risk tiers, eval gates, purpose limits and logs an auditor can read.
+Director of Engineering, London. I lead the engineers who build platforms other teams depend on, and today that means agentic AI platforms.
 
-Before this I led engineering for a logistics platform running in 130 countries at Maersk. Patent application filed (pending) on AI agents for customs clearance.
+I get hired for two kinds of problem. AI pilots that never reach production. And core platforms that have to be rebuilt while the business keeps running on them. Before my current role I led technology for a logistics business at Maersk, where we rebuilt the core platform without taking it offline. Patent application filed (pending) on AI agents for customs clearance.
 
-<sub>ISO/IEC 42001 Lead Auditor · ISO/IEC 27001 Lead Auditor · AWS Solutions Architect · Azure Solutions Architect Expert · TOGAF</sub>
+### What I am building now
+
+A software factory, in my own time. AI coding agents from several model providers take work from a written specification to a tested release, and a person approves the decisions that matter. I am using it to design and build a sovereign enterprise OS: a platform an organisation runs on its own infrastructure, where AI agents operate the IT estate under policy, with every agent action audited and reversible.
+
+The code is private. The lessons are not: I post a short one most days on [LinkedIn](https://linkedin.com/in/venkat-uk), about what agents break and the controls that fixed it.
 
 ### Small, runnable examples
 
-Each one runs offline in a few minutes, has tests, and says plainly what it does not do. Personal work, built in my own time.
+Each one runs offline in a few minutes with its tests. The README says plainly what it does not do. Personal work, built in my own time.
 
 | Repo | What it shows |
 |---|---|
-| [agent-action-tiers](https://github.com/mindfulcto-labs/agent-action-tiers) | Read, act, spend: three risk tiers for agent actions, a policy gate, and a log that shows if anyone edited it. |
+| [agent-action-tiers](https://github.com/mindfulcto-labs/agent-action-tiers) | Read, act, spend: risk tiers for agent actions behind a policy gate, with a log that shows if anyone edited it. |
 | [agentic-os](https://github.com/mindfulcto-labs/agentic-os) | A larger reference: agents ground plans in a domain graph and request governed capabilities, with every check traced. |
 | [agent-governance-kit](https://github.com/mindfulcto-labs/agent-governance-kit) | Reads agent run traces and reports gaps against EU AI Act Articles 12 and 14 and ISO/IEC 42001 Annex A. |
 | [compliance-as-code](https://github.com/mindfulcto-labs/compliance-as-code) | ISO/IEC 42001 and EU AI Act controls as code, with an AI bill of materials. |
@@ -22,11 +26,13 @@ More at [mindfulcto-labs](https://github.com/mindfulcto-labs).
 
 ### Upstream contributions
 
-Fixes to open-source agent and observability projects, including a merged change to [Prometheus Alertmanager](https://github.com/prometheus/alertmanager/pull/5465) and open pull requests to Google ADK for Go, the Claude Agent SDK for Python, Dagster, AWS MCP servers and promptfoo. [All pull requests](https://github.com/search?q=author%3Avenkat-uk+type%3Apr&type=pullrequests).
+Merged: a per-invocation limit on model calls in [Google ADK for Go](https://github.com/google/adk-go/pull/1412), and a context fix in [Prometheus Alertmanager](https://github.com/prometheus/alertmanager/pull/5465). Open: the [Claude Agent SDK for Python](https://github.com/anthropics/claude-agent-sdk-python/pull/1229), [Dagster](https://github.com/dagster-io/dagster/pull/34150) and [promptfoo](https://github.com/promptfoo/promptfoo/pull/10457). [All pull requests](https://github.com/search?q=author%3Avenkat-uk+type%3Apr&type=pullrequests).
 
 ### Writing
 
-[themindfulcto.com](https://themindfulcto.com): AI governance, agent safety, and how engineering teams work with AI. I also post on [LinkedIn](https://linkedin.com/in/venkat-uk).
+[themindfulcto.com](https://themindfulcto.com): agentic AI in production and how engineering teams work with it.
+
+<sub>TOGAF · ISO/IEC 27001 Lead Auditor · ISO/IEC 42001 Lead Auditor · ISACA CISM, CRISC and CGEIT exams passed</sub>
 
 [ORCID](https://orcid.org/0000-0001-6765-4154) · [Google Scholar](https://scholar.google.com/citations?user=gTxVAqwAAAAJ) · London, UK
 
