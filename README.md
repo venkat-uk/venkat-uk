@@ -1,12 +1,12 @@
 ## Venkat Ramachandran
 
-Director of Engineering, London. I lead the engineers who build platforms other teams depend on, and today that means agentic AI platforms.
+Director of Engineering, London. I take AI from pilot to production, and I rebuild the platforms a business runs on without switching them off.
 
-I get hired for two kinds of problem. AI pilots that never reach production. And core platforms that have to be rebuilt while the business keeps running on them. Before my current role I led technology for a logistics business at Maersk, where we rebuilt the core platform without taking it offline. Patent application filed (pending) on AI agents for customs clearance.
+Most recently I led a platform engineering group of 50+ engineers across the UK, US and India and built a company-wide agentic AI platform, with security controls and evals built in. Before that I led technology for a logistics business at Maersk, where we rebuilt the core platform without taking it offline. Patent application filed (pending) on AI agents for customs clearance.
 
 ### What I am building now
 
-A software factory, in my own time. AI coding agents from several model providers take work from a written specification to a tested release, and a person approves the decisions that matter. I am using it to design and build a sovereign enterprise OS: a platform an organisation runs on its own infrastructure, where AI agents operate the IT estate under policy, with every agent action audited and reversible.
+A software factory, in my own time. AI coding agents from several model providers take work from a written specification to a tested release, and a person approves the decisions that matter. I use it to build an enterprise platform where AI agents operate the IT estate under policy, with every agent action audited and reversible.
 
 The code is private. The lessons are not: I post a short one most days on [LinkedIn](https://linkedin.com/in/venkat-uk), about what agents break and the controls that fixed it.
 
