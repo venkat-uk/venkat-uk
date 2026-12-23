@@ -1,4 +1,4 @@
-## Venkat Ramachandran
+## Venkatesan Ramachandran
 
 Director of Engineering, London. I take AI from pilot to production, and I rebuild the platforms a business runs on without switching them off.
 
@@ -21,6 +21,8 @@ Each one runs offline in a few minutes with its tests. The README says plainly w
 | [agent-governance-kit](https://github.com/mindfulcto-labs/agent-governance-kit) | Reads agent run traces and reports gaps against EU AI Act Articles 12 and 14 and ISO/IEC 42001 Annex A. |
 | [compliance-as-code](https://github.com/mindfulcto-labs/compliance-as-code) | ISO/IEC 42001 and EU AI Act controls as code, with an AI bill of materials. |
 | [llm-gateway](https://github.com/mindfulcto-labs/llm-gateway) | One API in front of several model providers: routing, fallback, budgets and usage records. |
+| [apiloom-ce](https://github.com/mindfulcto-labs/apiloom-ce) | An open-source API gateway in Go: routing, auth, rate limits and one proxy for LLM calls, with very little added latency. |
+| [eval-release-gate](https://github.com/mindfulcto-labs/eval-release-gate) | Stops an AI release whose eval score falls below a pass mark agreed before the work started, and keeps an evidence log. |
 
 More at [mindfulcto-labs](https://github.com/mindfulcto-labs).
 
